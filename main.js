@@ -1,5 +1,5 @@
 /* ============================================
-   EL NAVEGANTE — MAIN.JS v2
+   ALOHA TÍA JUANA — MAIN.JS v2
    Secuencia cinematográfica + interacciones
    ============================================ */
 
@@ -93,8 +93,8 @@ function spawnParticles() {
   const container = document.getElementById('hero-particles');
   if (!container) return;
 
-  const emojis  = ['🌮','🎸','⭐','🎤','🔥','✨'];
-  const colors  = ['#E8A317','#C41E24','#FFD966','rgba(255,248,240,0.6)'];
+  const emojis  = ['🌴','🌺','🍹','🦐','🌊','✨'];
+  const colors  = ['#FFC93C','#EC1876','#17C9CC','#2FE87A','rgba(251,250,245,0.6)'];
   const count   = window.innerWidth < 600 ? 8 : 16;
 
   for (let i = 0; i < count; i++) {
@@ -302,7 +302,7 @@ filters.forEach(btn => {
 });
 
 /* ---- FORMULARIO → REDIRIGE EL MENSAJE A WHATSAPP ---- */
-const NUMERO_WHATSAPP_FORMULARIO = '528995072712';
+const NUMERO_WHATSAPP_FORMULARIO = '526612424574';
 
 document.getElementById('contact-form')?.addEventListener('submit', (e) => {
   e.preventDefault();
