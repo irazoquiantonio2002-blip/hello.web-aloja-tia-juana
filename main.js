@@ -94,7 +94,7 @@ function spawnParticles() {
   if (!container) return;
 
   const emojis  = ['🌴','🌺','🍹','🦐','🌊','✨'];
-  const colors  = ['#FFC93C','#EC1876','#17C9CC','#2FE87A','rgba(251,250,245,0.6)'];
+  const colors  = ['#E8B62E','#EA4B7E','#22D3D8','#33D95E','rgba(251,250,245,0.6)'];
   const count   = window.innerWidth < 600 ? 8 : 16;
 
   for (let i = 0; i < count; i++) {

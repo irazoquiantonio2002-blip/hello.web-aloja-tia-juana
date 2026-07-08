@@ -22,48 +22,22 @@
   <!-- Fuentes -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Lilita+One&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Pacifico&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet" />
 
   <!-- Estilos -->
   <link rel="stylesheet" href="style.css" />
 
   <!-- Favicon: mismo icono de la marca (palmera + atardecer) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='94' fill='%230A0D0C' stroke='%23FFC93C' stroke-width='6'/%3E%3Ccircle cx='100' cy='118' r='34' fill='%23FFE08A'/%3E%3Cpath d='M40 130 Q100 90 160 130' fill='%230A0D0C'/%3E%3Cpath d='M100 150 C 97 130 96 110 100 92' stroke='%23FFC93C' stroke-width='7' fill='none' stroke-linecap='round'/%3E%3Cg stroke='%232FE87A' stroke-width='8' stroke-linecap='round' fill='none'%3E%3Cpath d='M100 92 C 78 78 58 68 38 60'/%3E%3Cpath d='M100 92 C 86 70 78 52 72 30'/%3E%3Cpath d='M100 92 C 100 68 100 48 100 26'/%3E%3Cpath d='M100 92 C 114 70 122 52 128 30'/%3E%3Cpath d='M100 92 C 122 78 142 68 162 60'/%3E%3C/g%3E%3Ccircle cx='150' cy='145' r='9' fill='%23EC1876'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='94' fill='%230A0D0C' stroke='%23E8B62E' stroke-width='6'/%3E%3Ccircle cx='100' cy='118' r='34' fill='%23FFDE85'/%3E%3Cpath d='M40 130 Q100 90 160 130' fill='%230A0D0C'/%3E%3Cpath d='M100 150 C 97 130 96 110 100 92' stroke='%23E8B62E' stroke-width='7' fill='none' stroke-linecap='round'/%3E%3Cg stroke='%2333D95E' stroke-width='8' stroke-linecap='round' fill='none'%3E%3Cpath d='M100 92 C 78 78 58 68 38 60'/%3E%3Cpath d='M100 92 C 86 70 78 52 72 30'/%3E%3Cpath d='M100 92 C 100 68 100 48 100 26'/%3E%3Cpath d='M100 92 C 114 70 122 52 128 30'/%3E%3Cpath d='M100 92 C 122 78 142 68 162 60'/%3E%3C/g%3E%3Ccircle cx='150' cy='145' r='9' fill='%23EA4B7E'/%3E%3C/svg%3E" />
 </head>
 
 <body>
 
 <!-- ================================
-     LOGO DE MARCA (SVG inline) — palmera + atardecer, sin depender de archivos externos
-================================ -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <defs>
-    <symbol id="logo-mark" viewBox="0 0 200 200">
-      <circle cx="100" cy="100" r="94" fill="var(--negro)" stroke="var(--dorado)" stroke-width="6"/>
-      <!-- atardecer -->
-      <circle cx="100" cy="118" r="34" fill="var(--dorado-claro)"/>
-      <path d="M40 130 Q100 90 160 130" fill="var(--negro)"/>
-      <!-- tronco -->
-      <path d="M100 150 C 97 130 96 110 100 92" stroke="var(--dorado)" stroke-width="7" fill="none" stroke-linecap="round"/>
-      <!-- hojas de palmera -->
-      <g stroke="var(--verde-neon)" stroke-width="8" stroke-linecap="round" fill="none">
-        <path d="M100 92 C 78 78 58 68 38 60"/>
-        <path d="M100 92 C 86 70 78 52 72 30"/>
-        <path d="M100 92 C 100 68 100 48 100 26"/>
-        <path d="M100 92 C 114 70 122 52 128 30"/>
-        <path d="M100 92 C 122 78 142 68 162 60"/>
-      </g>
-      <!-- flor -->
-      <circle cx="150" cy="145" r="9" fill="var(--rosa)"/>
-    </symbol>
-  </defs>
-</svg>
-
-<!-- ================================
      LOADER
 ================================ -->
 <div id="loader" aria-hidden="true">
-  <svg class="loader-logo" role="img" aria-label="Aloha Tía Juana"><use href="#logo-mark"></use></svg>
+  <img class="loader-logo" src="logo.png" alt="Aloha Tía Juana" />
   <div class="loader-bar-wrap">
     <div class="loader-bar" id="loader-bar"></div>
   </div>
@@ -86,8 +60,7 @@
 ================================ -->
 <nav class="navbar" id="navbar" role="navigation" aria-label="Navegación principal">
   <a href="#" class="navbar-brand" aria-label="Ir al inicio">
-    <svg role="img" aria-label="Logo Aloha Tía Juana, Clamatos y Food"><use href="#logo-mark"></use></svg>
-    Aloha Tía Juana
+    <img src="logo.png" alt="Aloha Tía Juana - Clamatos & Food" class="navbar-logo" />
   </a>
 
   <ul class="nav-links">
@@ -115,7 +88,7 @@
 
   <!-- Marca de agua centrada -->
   <div class="hero-watermark" aria-hidden="true">
-    <svg><use href="#logo-mark"></use></svg>
+    <img src="logo.png" alt="" />
   </div>
 
   <!-- Gradiente radial sutil -->
@@ -270,7 +243,7 @@
     <article class="menu-card reveal fade-up" data-cat="mariscos" style="transition-delay:.08s">
       <img src="https://images.pexels.com/photos/19725435/pexels-photo-19725435.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Aguachile de camarón con pepino, cebolla morada y aguacate" class="menu-card-img" />
       <div class="menu-card-body">
-        <span class="menu-card-label">Mariscos Frescos</span>
+        <span class="menu-card-label menu-card-label--verde">Mariscos Frescos</span>
         <h3 class="menu-card-name">Aguachile</h3>
         <p class="menu-card-desc">Camarón fresco marinado en su jugo de limón y chile verde, con pepino y cebolla morada. Picante, fresco y directo del mar.</p>
         <div class="menu-card-price-row">
@@ -282,7 +255,7 @@
     <article class="menu-card reveal fade-up" data-cat="mariscos" style="transition-delay:.16s">
       <img src="https://images.unsplash.com/photo-1654018334224-4887d9e85ffe?auto=format&fit=crop&w=800&q=80" alt="Tostadas de mariscos con ceviche, pepino y cebolla morada" class="menu-card-img" />
       <div class="menu-card-body">
-        <span class="menu-card-label">Mariscos Frescos</span>
+        <span class="menu-card-label menu-card-label--verde">Mariscos Frescos</span>
         <h3 class="menu-card-name">Tostada de Mariscos</h3>
         <p class="menu-card-desc">Tostada bien crujiente cargada de mariscos frescos, aguacate y toda la sazón costera de Aloha Tía Juana.</p>
         <div class="menu-card-price-row">
@@ -294,7 +267,7 @@
     <article class="menu-card reveal fade-up" data-cat="mariscos" style="transition-delay:.24s">
       <img src="https://images.unsplash.com/photo-1751152841046-feebbcad7f29?auto=format&fit=crop&w=800&q=80" alt="Botana de camarones preparada con limón y salsa" class="menu-card-img" />
       <div class="menu-card-body">
-        <span class="menu-card-label">Mariscos Frescos</span>
+        <span class="menu-card-label menu-card-label--verde">Mariscos Frescos</span>
         <h3 class="menu-card-name">Botana Preparada</h3>
         <p class="menu-card-desc">Botana de mariscos preparada con las salsas de la casa, ideal para compartir en buena compañía.</p>
         <div class="menu-card-price-row">
@@ -362,7 +335,7 @@
 ================================ -->
 <section class="section-services" id="servicios">
   <div class="section-header">
-    <div class="section-tag" style="background:#FFC93C;color:#0A0D0C;">🛵 Cómo se vive Aloha Tía Juana</div>
+    <div class="section-tag" style="background:#E8B62E;color:#0A0D0C;">🛵 Cómo se vive Aloha Tía Juana</div>
     <br/><br/>
     <h2 class="section-title">Tu Antojo, Directo a Tu Puerta</h2>
   </div>
@@ -400,7 +373,7 @@
 
     <!-- Cuándo pedir -->
     <div class="reveal fade-right">
-      <div class="section-tag" style="background:#FFF3D1;color:#0A0D0C;margin-bottom:20px;display:inline-block;">📅 ¿Cuándo pedir?</div>
+      <div class="section-tag" style="background:#FFF6D9;color:#0A0D0C;margin-bottom:20px;display:inline-block;">📅 ¿Cuándo pedir?</div>
       <div class="horarios-table sticker">
         <div class="horarios-row header">
           <span>Momento</span>
@@ -418,7 +391,7 @@
           <span class="dia">Antojo</span>
           <span class="hora">🦐🌮 Mariscos y antojitos frescos</span>
         </div>
-        <div class="horarios-row" style="background:#FFF3D1; font-size:.85rem; color:#4C615C;">
+        <div class="horarios-row" style="background:#FFF6D9; font-size:.85rem; color:#4C615C;">
           <span>⚡ ¿Horario exacto hoy?</span>
           <span>Pregúntanos por WhatsApp</span>
         </div>
@@ -596,11 +569,8 @@
 <footer role="contentinfo">
   <div class="footer-inner">
     <div class="footer-brand-wrap">
-      <svg role="img" aria-label="Logo Aloha Tía Juana"><use href="#logo-mark"></use></svg>
-      <div>
-        <div class="footer-brand">Aloha Tía Juana</div>
-        <p class="footer-tagline">Clamatos & Food. Sabor costero en Rosarito, Baja California.</p>
-      </div>
+      <img src="logo.png" alt="Aloha Tía Juana" class="footer-logo" />
+      <p class="footer-tagline">Clamatos & Food. Sabor costero en Rosarito, Baja California.</p>
     </div>
 
     <div class="footer-center">
